@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Odin Recipes — High-end</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Odin Recipes</h1>
+      <input id="search" class="search" placeholder="Search recipes or ingredients..." aria-label="Search recipes">
+    </div>
+  </header>
+
+  <main class="container">
+    <section aria-labelledby="recipes-heading" class="recipes-section">
+      <h2 id="recipes-heading" class="visually-hidden">Recipes</h2>
+      <div id="cards" class="cards-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-panel" role="document">
+      <button id="closeModal" class="modal-close" aria-label="Close">✕</button>
+      <article id="modalContent" class="recipe-full"></article>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built for The Odin Project — Enhanced by  <a href="https://github.com/hussein-salim25" target="_blank">Hussein Salim</a> for Odin Projects</p>
+      <p><small>Local ratings stored in your browser (localStorage).</small></p>
+    </div>
+  </footer>
+
+  <script src="script.js" type="module"></script>
+</body>
+</html>
